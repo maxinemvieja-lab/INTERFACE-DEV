@@ -1,0 +1,1274 @@
+{
+  "AF": {
+    "Total": 30,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 30,
+    "Undocumented Migrants": 0
+  },
+  "AL": {
+    "Total": 511,
+    "Permanent Migrants": 2,
+    "Temporary Migrants": 509,
+    "Undocumented Migrants": 0
+  },
+  "DZ": {
+    "Total": 449,
+    "Permanent Migrants": 11,
+    "Temporary Migrants": 438,
+    "Undocumented Migrants": 0
+  },
+  "AO": {
+    "Total": 1524,
+    "Permanent Migrants": 28,
+    "Temporary Migrants": 1319,
+    "Undocumented Migrants": 177
+  },
+  "AI": {
+    "Total": 17,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 17,
+    "Undocumented Migrants": 0
+  },
+  "AG": {
+    "Total": 53,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 53,
+    "Undocumented Migrants": 0
+  },
+  "AR": {
+    "Total": 210,
+    "Permanent Migrants": 131,
+    "Temporary Migrants": 78,
+    "Undocumented Migrants": 1
+  },
+  "AM": {
+    "Total": 282,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 129,
+    "Undocumented Migrants": 141
+  },
+  "AW": {
+    "Total": 1108,
+    "Permanent Migrants": 923,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 185
+  },
+  "AU": {
+    "Total": 330746,
+    "Permanent Migrants": 232688,
+    "Temporary Migrants": 87798,
+    "Undocumented Migrants": 10260
+  },
+  "AT": {
+    "Total": 6665,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 6665,
+    "Undocumented Migrants": 0
+  },
+  "AZ": {
+    "Total": 418,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 228,
+    "Undocumented Migrants": 190
+  },
+  "BS": {
+    "Total": 1690,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1690,
+    "Undocumented Migrants": 0
+  },
+  "BH": {
+    "Total": 57408,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 52543,
+    "Undocumented Migrants": 4865
+  },
+  "BD": {
+    "Total": 709,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 709,
+    "Undocumented Migrants": 0
+  },
+  "BB": {
+    "Total": 7,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 7,
+    "Undocumented Migrants": 0
+  },
+  "BY": {
+    "Total": 58,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 17,
+    "Undocumented Migrants": 29
+  },
+  "BE": {
+    "Total": 18587,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 18587,
+    "Undocumented Migrants": 0
+  },
+  "BZ": {
+    "Total": 48,
+    "Permanent Migrants": 22,
+    "Temporary Migrants": 26,
+    "Undocumented Migrants": 0
+  },
+  "BJ": {
+    "Total": 28,
+    "Permanent Migrants": 28,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "BM": {
+    "Total": 1334,
+    "Permanent Migrants": 1334,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "BT": {
+    "Total": 8,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 8,
+    "Undocumented Migrants": 0
+  },
+  "BO": {
+    "Total": 58,
+    "Permanent Migrants": 37,
+    "Temporary Migrants": 20,
+    "Undocumented Migrants": 1
+  },
+  "BQ": {
+    "Total": 5,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 5,
+    "Undocumented Migrants": 0
+  },
+  "BA": {
+    "Total": 93,
+    "Permanent Migrants": 7,
+    "Temporary Migrants": 86,
+    "Undocumented Migrants": 0
+  },
+  "BW": {
+    "Total": 200,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 200,
+    "Undocumented Migrants": 0
+  },
+  "BR": {
+    "Total": 1100,
+    "Permanent Migrants": 400,
+    "Temporary Migrants": 600,
+    "Undocumented Migrants": 100
+  },
+  "VG": {
+    "Total": 590,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 590,
+    "Undocumented Migrants": 0
+  },
+  "BN": {
+    "Total": 20366,
+    "Permanent Migrants": 70,
+    "Temporary Migrants": 20196,
+    "Undocumented Migrants": 100
+  },
+  "BG": {
+    "Total": 386,
+    "Permanent Migrants": 132,
+    "Temporary Migrants": 254,
+    "Undocumented Migrants": 0
+  },
+  "BF": {
+    "Total": 50,
+    "Permanent Migrants": 2,
+    "Temporary Migrants": 48,
+    "Undocumented Migrants": 0
+  },
+  "BI": {
+    "Total": 9,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 9,
+    "Undocumented Migrants": 0
+  },
+  "KH": {
+    "Total": 7543,
+    "Permanent Migrants": 43,
+    "Temporary Migrants": 5857,
+    "Undocumented Migrants": 1643
+  },
+  "CM": {
+    "Total": 136,
+    "Permanent Migrants": 3,
+    "Temporary Migrants": 133,
+    "Undocumented Migrants": 0
+  },
+  "CA": {
+    "Total": 973881,
+    "Permanent Migrants": 894679,
+    "Temporary Migrants": 79202,
+    "Undocumented Migrants": 0
+  },
+  "CV": {
+    "Total": 2,
+    "Permanent Migrants": 2,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "KY": {
+    "Total": 4156,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 4156,
+    "Undocumented Migrants": 0
+  },
+  "CF": {
+    "Total": 22,
+    "Permanent Migrants": 1,
+    "Temporary Migrants": 21,
+    "Undocumented Migrants": 0
+  },
+  "TD": {
+    "Total": 41,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 41,
+    "Undocumented Migrants": 0
+  },
+  "CL": {
+    "Total": 860,
+    "Permanent Migrants": 96,
+    "Temporary Migrants": 744,
+    "Undocumented Migrants": 20
+  },
+  "CN": {
+    "Total": 270000,
+    "Permanent Migrants": 22405,
+    "Temporary Migrants": 245477,
+    "Undocumented Migrants": 2118
+  },
+  "MP": {
+    "Total": 17613,
+    "Permanent Migrants": 4280,
+    "Temporary Migrants": 12470,
+    "Undocumented Migrants": 863
+  },
+  "CO": {
+    "Total": 100,
+    "Permanent Migrants": 50,
+    "Temporary Migrants": 30,
+    "Undocumented Migrants": 20
+  },
+  "KM": {
+    "Total": 1,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1,
+    "Undocumented Migrants": 0
+  },
+  "CG": {
+    "Total": 22,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 22,
+    "Undocumented Migrants": 0
+  },
+  "CK": {
+    "Total": 500,
+    "Permanent Migrants": 32,
+    "Temporary Migrants": 468,
+    "Undocumented Migrants": 0
+  },
+  "CR": {
+    "Total": 850,
+    "Permanent Migrants": 150,
+    "Temporary Migrants": 240,
+    "Undocumented Migrants": 460
+  },
+  "CI": {
+    "Total": 115,
+    "Permanent Migrants": 4,
+    "Temporary Migrants": 111,
+    "Undocumented Migrants": 0
+  },
+  "HR": {
+    "Total": 12607,
+    "Permanent Migrants": 89,
+    "Temporary Migrants": 12518,
+    "Undocumented Migrants": 0
+  },
+  "CU": {
+    "Total": 30,
+    "Permanent Migrants": 6,
+    "Temporary Migrants": 24,
+    "Undocumented Migrants": 0
+  },
+  "CW": {
+    "Total": 100,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 100,
+    "Undocumented Migrants": 0
+  },
+  "CY": {
+    "Total": 8906,
+    "Permanent Migrants": 896,
+    "Temporary Migrants": 5800,
+    "Undocumented Migrants": 2210
+  },
+  "CZ": {
+    "Total": 10418,
+    "Permanent Migrants": 508,
+    "Temporary Migrants": 9910,
+    "Undocumented Migrants": 0
+  },
+  "CD": {
+    "Total": 390,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 390,
+    "Undocumented Migrants": 0
+  },
+  "DK": {
+    "Total": 13326,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 13326,
+    "Undocumented Migrants": 0
+  },
+  "DJ": {
+    "Total": 140,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 44,
+    "Undocumented Migrants": 96
+  },
+  "DM": {
+    "Total": 3,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 3,
+    "Undocumented Migrants": 0
+  },
+  "DO": {
+    "Total": 65,
+    "Permanent Migrants": 65,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "EC": {
+    "Total": 134,
+    "Permanent Migrants": 100,
+    "Temporary Migrants": 28,
+    "Undocumented Migrants": 6
+  },
+  "EG": {
+    "Total": 2297,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 2297,
+    "Undocumented Migrants": 0
+  },
+  "SV": {
+    "Total": 25,
+    "Permanent Migrants": 20,
+    "Temporary Migrants": 5,
+    "Undocumented Migrants": 0
+  },
+  "GQ": {
+    "Total": 88,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 88,
+    "Undocumented Migrants": 0
+  },
+  "ER": {
+    "Total": 11,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1,
+    "Undocumented Migrants": 10
+  },
+  "EE": {
+    "Total": 226,
+    "Permanent Migrants": 2,
+    "Temporary Migrants": 224,
+    "Undocumented Migrants": 0
+  },
+  "SZ": {
+    "Total": 250,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 250,
+    "Undocumented Migrants": 0
+  },
+  "ET": {
+    "Total": 143,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 143,
+    "Undocumented Migrants": 0
+  },
+  "FK": {
+    "Total": 172,
+    "Permanent Migrants": 80,
+    "Temporary Migrants": 92,
+    "Undocumented Migrants": 0
+  },
+  "FO": {
+    "Total": 717,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 717,
+    "Undocumented Migrants": 0
+  },
+  "FM": {
+    "Total": 2073,
+    "Permanent Migrants": 271,
+    "Temporary Migrants": 1802,
+    "Undocumented Migrants": 0
+  },
+  "FJ": {
+    "Total": 400,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 388,
+    "Undocumented Migrants": 0
+  },
+  "FI": {
+    "Total": 7238,
+    "Permanent Migrants": 7238,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "FR": {
+    "Total": 31831,
+    "Permanent Migrants": 20489,
+    "Temporary Migrants": 974,
+    "Undocumented Migrants": 10368
+  },
+  "PF": {
+    "Total": 27,
+    "Permanent Migrants": 25,
+    "Temporary Migrants": 2,
+    "Undocumented Migrants": 0
+  },
+  "GA": {
+    "Total": 148,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 141,
+    "Undocumented Migrants": 7
+  },
+  "GM": {
+    "Total": 23,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 15,
+    "Undocumented Migrants": 8
+  },
+  "GE": {
+    "Total": 95,
+    "Permanent Migrants": 24,
+    "Temporary Migrants": 67,
+    "Undocumented Migrants": 4
+  },
+  "DE": {
+    "Total": 49631,
+    "Permanent Migrants": 15051,
+    "Temporary Migrants": 31130,
+    "Undocumented Migrants": 3450
+  },
+  "GH": {
+    "Total": 985,
+    "Permanent Migrants": 30,
+    "Temporary Migrants": 930,
+    "Undocumented Migrants": 25
+  },
+  "GR": {
+    "Total": 19200,
+    "Permanent Migrants": 1700,
+    "Temporary Migrants": 15500,
+    "Undocumented Migrants": 2000
+  },
+  "GL": {
+    "Total": 1043,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1043,
+    "Undocumented Migrants": 0
+  },
+  "GD": {
+    "Total": 12,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 12,
+    "Undocumented Migrants": 0
+  },
+  "GU_GTMO": {
+    "Total": 218,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 218,
+    "Undocumented Migrants": 0
+  },
+  "GT": {
+    "Total": 231,
+    "Permanent Migrants": 148,
+    "Temporary Migrants": 76,
+    "Undocumented Migrants": 7
+  },
+  "GN": {
+    "Total": 60,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 60,
+    "Undocumented Migrants": 0
+  },
+  "GW": {
+    "Total": 2,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 2,
+    "Undocumented Migrants": 0
+  },
+  "GY": {
+    "Total": 90,
+    "Permanent Migrants": 20,
+    "Temporary Migrants": 60,
+    "Undocumented Migrants": 10
+  },
+  "HT": {
+    "Total": 128,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 128,
+    "Undocumented Migrants": 0
+  },
+  "HN": {
+    "Total": 86,
+    "Permanent Migrants": 80,
+    "Temporary Migrants": 6,
+    "Undocumented Migrants": 0
+  },
+  "HU": {
+    "Total": 11208,
+    "Permanent Migrants": 159,
+    "Temporary Migrants": 11049,
+    "Undocumented Migrants": 0
+  },
+  "IS": {
+    "Total": 2761,
+    "Permanent Migrants": 1298,
+    "Temporary Migrants": 1333,
+    "Undocumented Migrants": 130
+  },
+  "IN": {
+    "Total": 1356,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1356,
+    "Undocumented Migrants": 0
+  },
+  "ID": {
+    "Total": 6085,
+    "Permanent Migrants": 5629,
+    "Temporary Migrants": 264,
+    "Undocumented Migrants": 192
+  },
+  "IR": {
+    "Total": 1254,
+    "Permanent Migrants": 1069,
+    "Temporary Migrants": 183,
+    "Undocumented Migrants": 2
+  },
+  "IQ": {
+    "Total": 1598,
+    "Permanent Migrants": 42,
+    "Temporary Migrants": 1386,
+    "Undocumented Migrants": 170
+  },
+  "IE": {
+    "Total": 8004,
+    "Permanent Migrants": 291,
+    "Temporary Migrants": 7713,
+    "Undocumented Migrants": 0
+  },
+  "IL": {
+    "Total": 30742,
+    "Permanent Migrants": 9,
+    "Temporary Migrants": 23234,
+    "Undocumented Migrants": 7499
+  },
+  "IT": {
+    "Total": 163331,
+    "Permanent Migrants": 1153,
+    "Temporary Migrants": 162178,
+    "Undocumented Migrants": 0
+  },
+  "JM": {
+    "Total": 409,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 409,
+    "Undocumented Migrants": 0
+  },
+  "JP": {
+    "Total": 336227,
+    "Permanent Migrants": 140568,
+    "Temporary Migrants": 190725,
+    "Undocumented Migrants": 4934
+  },
+  "JO": {
+    "Total": 41462,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 21091,
+    "Undocumented Migrants": 20371
+  },
+  "KZ": {
+    "Total": 4944,
+    "Permanent Migrants": 5,
+    "Temporary Migrants": 1643,
+    "Undocumented Migrants": 3296
+  },
+  "KE": {
+    "Total": 211,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 211,
+    "Undocumented Migrants": 0
+  },
+  "KI": {
+    "Total": 14,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 14,
+    "Undocumented Migrants": 0
+  },
+  "KW": {
+    "Total": 272743,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 262385,
+    "Undocumented Migrants": 10358
+  },
+  "KG": {
+    "Total": 140,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 140,
+    "Undocumented Migrants": 0
+  },
+  "LA": {
+    "Total": 2255,
+    "Permanent Migrants": 3,
+    "Temporary Migrants": 2249,
+    "Undocumented Migrants": 3
+  },
+  "LV": {
+    "Total": 307,
+    "Permanent Migrants": 7,
+    "Temporary Migrants": 300,
+    "Undocumented Migrants": 0
+  },
+  "LB": {
+    "Total": 17537,
+    "Permanent Migrants": 1516,
+    "Temporary Migrants": 5501,
+    "Undocumented Migrants": 10520
+  },
+  "LS": {
+    "Total": 250,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 250,
+    "Undocumented Migrants": 0
+  },
+  "LR": {
+    "Total": 150,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 138,
+    "Undocumented Migrants": 0
+  },
+  "LY": {
+    "Total": 2198,
+    "Permanent Migrants": 57,
+    "Temporary Migrants": 1666,
+    "Undocumented Migrants": 475
+  },
+  "LI": {
+    "Total": 32,
+    "Permanent Migrants": 32,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "LT": {
+    "Total": 230,
+    "Permanent Migrants": 230,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "LU": {
+    "Total": 1287,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1287,
+    "Undocumented Migrants": 0
+  },
+  "MG": {
+    "Total": 475,
+    "Permanent Migrants": 80,
+    "Temporary Migrants": 395,
+    "Undocumented Migrants": 0
+  },
+  "MW": {
+    "Total": 44,
+    "Permanent Migrants": 8,
+    "Temporary Migrants": 36,
+    "Undocumented Migrants": 0
+  },
+  "MY": {
+    "Total": 950043,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 321593,
+    "Undocumented Migrants": 628450
+  },
+  "MV": {
+    "Total": 5083,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 5083,
+    "Undocumented Migrants": 0
+  },
+  "ML": {
+    "Total": 17,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 17,
+    "Undocumented Migrants": 0
+  },
+  "MT": {
+    "Total": 11736,
+    "Permanent Migrants": 5,
+    "Temporary Migrants": 11731,
+    "Undocumented Migrants": 0
+  },
+  "MR": {
+    "Total": 59,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 59,
+    "Undocumented Migrants": 0
+  },
+  "MU": {
+    "Total": 150,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 150,
+    "Undocumented Migrants": 0
+  },
+  "MX": {
+    "Total": 1243,
+    "Permanent Migrants": 1040,
+    "Temporary Migrants": 203,
+    "Undocumented Migrants": 0
+  },
+  "MD": {
+    "Total": 11,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 11,
+    "Undocumented Migrants": 0
+  },
+  "MC": {
+    "Total": 14,
+    "Permanent Migrants": 14,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "MN": {
+    "Total": 500,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 500,
+    "Undocumented Migrants": 0
+  },
+  "ME": {
+    "Total": 146,
+    "Permanent Migrants": 72,
+    "Temporary Migrants": 74,
+    "Undocumented Migrants": 0
+  },
+  "MA": {
+    "Total": 4326,
+    "Permanent Migrants": 23,
+    "Temporary Migrants": 4166,
+    "Undocumented Migrants": 137
+  },
+  "MZ": {
+    "Total": 150,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 150,
+    "Undocumented Migrants": 0
+  },
+  "MM": {
+    "Total": 793,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 793,
+    "Undocumented Migrants": 0
+  },
+  "NA": {
+    "Total": 121,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 121,
+    "Undocumented Migrants": 0
+  },
+  "NR": {
+    "Total": 58,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 46,
+    "Undocumented Migrants": 0
+  },
+  "NP": {
+    "Total": 128,
+    "Permanent Migrants": 88,
+    "Temporary Migrants": 37,
+    "Undocumented Migrants": 3
+  },
+  "NL": {
+    "Total": 24945,
+    "Permanent Migrants": 19691,
+    "Temporary Migrants": 2050,
+    "Undocumented Migrants": 3204
+  },
+  "NC": {
+    "Total": 70,
+    "Permanent Migrants": 12,
+    "Temporary Migrants": 58,
+    "Undocumented Migrants": 0
+  },
+  "NZ": {
+    "Total": 98965,
+    "Permanent Migrants": 65589,
+    "Temporary Migrants": 33376,
+    "Undocumented Migrants": 0
+  },
+  "NI": {
+    "Total": 41,
+    "Permanent Migrants": 41,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "NG": {
+    "Total": 2047,
+    "Permanent Migrants": 132,
+    "Temporary Migrants": 1816,
+    "Undocumented Migrants": 99
+  },
+  "NU": {
+    "Total": 31,
+    "Permanent Migrants": 3,
+    "Temporary Migrants": 28,
+    "Undocumented Migrants": 0
+  },
+  "XC": {
+    "Total": 1767,
+    "Permanent Migrants": 158,
+    "Temporary Migrants": 1009,
+    "Undocumented Migrants": 600
+  },
+  "NO": {
+    "Total": 29440,
+    "Permanent Migrants": 18766,
+    "Temporary Migrants": 9817,
+    "Undocumented Migrants": 857
+  },
+  "OM": {
+    "Total": 58250,
+    "Permanent Migrants": 7834,
+    "Temporary Migrants": 48449,
+    "Undocumented Migrants": 1967
+  },
+  "PK": {
+    "Total": 3151,
+    "Permanent Migrants": 586,
+    "Temporary Migrants": 1788,
+    "Undocumented Migrants": 777
+  },
+  "PW": {
+    "Total": 2991,
+    "Permanent Migrants": 89,
+    "Temporary Migrants": 2899,
+    "Undocumented Migrants": 3
+  },
+  "PS": {
+    "Total": 411,
+    "Permanent Migrants": 382,
+    "Temporary Migrants": 26,
+    "Undocumented Migrants": 3
+  },
+  "PA": {
+    "Total": 178,
+    "Permanent Migrants": 11,
+    "Temporary Migrants": 167,
+    "Undocumented Migrants": 0
+  },
+  "PG": {
+    "Total": 35969,
+    "Permanent Migrants": 784,
+    "Temporary Migrants": 34716,
+    "Undocumented Migrants": 469
+  },
+  "PY": {
+    "Total": 63,
+    "Permanent Migrants": 43,
+    "Temporary Migrants": 20,
+    "Undocumented Migrants": 0
+  },
+  "PE": {
+    "Total": 160,
+    "Permanent Migrants": 64,
+    "Temporary Migrants": 37,
+    "Undocumented Migrants": 59
+  },
+  "PL": {
+    "Total": 4083,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 4083,
+    "Undocumented Migrants": 0
+  },
+  "PT": {
+    "Total": 1726,
+    "Permanent Migrants": 599,
+    "Temporary Migrants": 997,
+    "Undocumented Migrants": 130
+  },
+  "PR": {
+    "Total": 94,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 94,
+    "Undocumented Migrants": 0
+  },
+  "QA": {
+    "Total": 222563,
+    "Permanent Migrants": 2,
+    "Temporary Migrants": 222534,
+    "Undocumented Migrants": 27
+  },
+  "KR": {
+    "Total": 70578,
+    "Permanent Migrants": 17107,
+    "Temporary Migrants": 53471,
+    "Undocumented Migrants": 0
+  },
+  "MH": {
+    "Total": 843,
+    "Permanent Migrants": 765,
+    "Temporary Migrants": 78,
+    "Undocumented Migrants": 0
+  },
+  "RO": {
+    "Total": 3414,
+    "Permanent Migrants": 956,
+    "Temporary Migrants": 2458,
+    "Undocumented Migrants": 0
+  },
+  "RU": {
+    "Total": 56024,
+    "Permanent Migrants": 834,
+    "Temporary Migrants": 4190,
+    "Undocumented Migrants": 51000
+  },
+  "RW": {
+    "Total": 44,
+    "Permanent Migrants": 8,
+    "Temporary Migrants": 36,
+    "Undocumented Migrants": 0
+  },
+  "BQ_SA": {
+    "Total": 75,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 75,
+    "Undocumented Migrants": 0
+  },
+  "KN": {
+    "Total": 48,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 48,
+    "Undocumented Migrants": 0
+  },
+  "LC": {
+    "Total": 55,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 55,
+    "Undocumented Migrants": 0
+  },
+  "VC": {
+    "Total": 42,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 42,
+    "Undocumented Migrants": 0
+  },
+  "WS": {
+    "Total": 300,
+    "Permanent Migrants": 6,
+    "Temporary Migrants": 294,
+    "Undocumented Migrants": 0
+  },
+  "SM": {
+    "Total": 71,
+    "Permanent Migrants": 1,
+    "Temporary Migrants": 70,
+    "Undocumented Migrants": 0
+  },
+  "ST": {
+    "Total": 27,
+    "Permanent Migrants": 6,
+    "Temporary Migrants": 21,
+    "Undocumented Migrants": 0
+  },
+  "SA": {
+    "Total": 743046,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 743046,
+    "Undocumented Migrants": 0
+  },
+  "SN": {
+    "Total": 52,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 52,
+    "Undocumented Migrants": 0
+  },
+  "RS": {
+    "Total": 438,
+    "Permanent Migrants": 63,
+    "Temporary Migrants": 375,
+    "Undocumented Migrants": 0
+  },
+  "SC": {
+    "Total": 72,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 72,
+    "Undocumented Migrants": 0
+  },
+  "SL": {
+    "Total": 240,
+    "Permanent Migrants": 10,
+    "Temporary Migrants": 228,
+    "Undocumented Migrants": 2
+  },
+  "SG": {
+    "Total": 231050,
+    "Permanent Migrants": 31050,
+    "Temporary Migrants": 200000,
+    "Undocumented Migrants": 0
+  },
+  "SK": {
+    "Total": 1013,
+    "Permanent Migrants": 215,
+    "Temporary Migrants": 798,
+    "Undocumented Migrants": 0
+  },
+  "SI": {
+    "Total": 413,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 413,
+    "Undocumented Migrants": 0
+  },
+  "SB": {
+    "Total": 566,
+    "Permanent Migrants": 25,
+    "Temporary Migrants": 526,
+    "Undocumented Migrants": 15
+  },
+  "SO": {
+    "Total": 35,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 35,
+    "Undocumented Migrants": 0
+  },
+  "ZA": {
+    "Total": 1310,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 1310,
+    "Undocumented Migrants": 0
+  },
+  "SS": {
+    "Total": 105,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 105,
+    "Undocumented Migrants": 0
+  },
+  "ES": {
+    "Total": 53279,
+    "Permanent Migrants": 38974,
+    "Temporary Migrants": 10408,
+    "Undocumented Migrants": 3897
+  },
+  "LK": {
+    "Total": 677,
+    "Permanent Migrants": 522,
+    "Temporary Migrants": 137,
+    "Undocumented Migrants": 18
+  },
+  "SD": {
+    "Total": 72,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 72,
+    "Undocumented Migrants": 0
+  },
+  "SR": {
+    "Total": 290,
+    "Permanent Migrants": 70,
+    "Temporary Migrants": 200,
+    "Undocumented Migrants": 20
+  },
+  "SE": {
+    "Total": 23920,
+    "Permanent Migrants": 23000,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 920
+  },
+  "CH": {
+    "Total": 13887,
+    "Permanent Migrants": 8790,
+    "Temporary Migrants": 2667,
+    "Undocumented Migrants": 2430
+  },
+  "SY": {
+    "Total": 778,
+    "Permanent Migrants": 43,
+    "Temporary Migrants": 54,
+    "Undocumented Migrants": 681
+  },
+  "TW": {
+    "Total": 145288,
+    "Permanent Migrants": "NSDA",
+    "Temporary Migrants": 145288,
+    "Undocumented Migrants": "NSDA"
+  },
+  "TJ": {
+    "Total": 8,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 6,
+    "Undocumented Migrants": 2
+  },
+  "TZ": {
+    "Total": 220,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 220,
+    "Undocumented Migrants": 0
+  },
+  "TH": {
+    "Total": 32950,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 32950,
+    "Undocumented Migrants": 0
+  },
+  "TL": {
+    "Total": 1542,
+    "Permanent Migrants": 6,
+    "Temporary Migrants": 804,
+    "Undocumented Migrants": 732
+  },
+  "TG": {
+    "Total": 18,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 18,
+    "Undocumented Migrants": 0
+  },
+  "TO": {
+    "Total": 87,
+    "Permanent Migrants": 5,
+    "Temporary Migrants": 82,
+    "Undocumented Migrants": 0
+  },
+  "TT": {
+    "Total": 672,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 672,
+    "Undocumented Migrants": 0
+  },
+  "TN": {
+    "Total": 222,
+    "Permanent Migrants": 182,
+    "Temporary Migrants": 39,
+    "Undocumented Migrants": 1
+  },
+  "TR": {
+    "Total": 6344,
+    "Permanent Migrants": 273,
+    "Temporary Migrants": 5121,
+    "Undocumented Migrants": 950
+  },
+  "TM": {
+    "Total": 14,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 14,
+    "Undocumented Migrants": 0
+  },
+  "TC": {
+    "Total": 806,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 806,
+    "Undocumented Migrants": 0
+  },
+  "TV": {
+    "Total": 20,
+    "Permanent Migrants": 4,
+    "Temporary Migrants": 16,
+    "Undocumented Migrants": 0
+  },
+  "UG": {
+    "Total": 175,
+    "Permanent Migrants": 5,
+    "Temporary Migrants": 170,
+    "Undocumented Migrants": 0
+  },
+  "UA": {
+    "Total": 22,
+    "Permanent Migrants": 16,
+    "Temporary Migrants": 4,
+    "Undocumented Migrants": 2
+  },
+  "AE": {
+    "Total": 648929,
+    "Permanent Migrants": 638786,
+    "Temporary Migrants": 9750,
+    "Undocumented Migrants": 393
+  },
+  "GB": {
+    "Total": 201335,
+    "Permanent Migrants": 102833,
+    "Temporary Migrants": 85008,
+    "Undocumented Migrants": 13494
+  },
+  "US": {
+    "Total": 4424687,
+    "Permanent Migrants": 3539829,
+    "Temporary Migrants": 514858,
+    "Undocumented Migrants": 370000
+  },
+  "UY": {
+    "Total": 28,
+    "Permanent Migrants": 24,
+    "Temporary Migrants": 3,
+    "Undocumented Migrants": 1
+  },
+  "VI": {
+    "Total": 134,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 134,
+    "Undocumented Migrants": 0
+  },
+  "UZ": {
+    "Total": 1463,
+    "Permanent Migrants": 3,
+    "Temporary Migrants": 1460,
+    "Undocumented Migrants": 0
+  },
+  "VU": {
+    "Total": 522,
+    "Permanent Migrants": 60,
+    "Temporary Migrants": 462,
+    "Undocumented Migrants": 0
+  },
+  "VA": {
+    "Total": 3490,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 3490,
+    "Undocumented Migrants": 0
+  },
+  "VE": {
+    "Total": 150,
+    "Permanent Migrants": 10,
+    "Temporary Migrants": 100,
+    "Undocumented Migrants": 40
+  },
+  "VN": {
+    "Total": 7601,
+    "Permanent Migrants": 9,
+    "Temporary Migrants": 7592,
+    "Undocumented Migrants": 0
+  },
+  "WF": {
+    "Total": 1,
+    "Permanent Migrants": 1,
+    "Temporary Migrants": 0,
+    "Undocumented Migrants": 0
+  },
+  "ZM": {
+    "Total": 255,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 255,
+    "Undocumented Migrants": 0
+  },
+  "ZW": {
+    "Total": 27,
+    "Permanent Migrants": 0,
+    "Temporary Migrants": 27,
+    "Undocumented Migrants": 0
+  }
+}

@@ -1,0 +1,389 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    background: #2a2622;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+h1 {
+    color: #fff;
+    font-size: clamp(2rem, 6vw, 60px);
+    line-height: 1;
+    font-weight: bold;
+}
+
+h2 {
+    color: #fff;
+    font-size: clamp(1rem, 4vw, 20px);
+    line-height: 1.5;
+}
+
+h3 {
+    color: #fff;
+    font-size: clamp(1.5rem, 5vw, 40px);
+    line-height: 1.5;
+}
+
+p {
+    color: #fff;
+    font-weight: lighter;
+}
+
+p a {
+    color: #fff;
+    font-weight: 300;
+    text-decoration: underline;
+}
+
+p a:hover {
+    color: #ddd;
+}
+
+h1 {
+    color: #fff;
+    font-size: 60px;
+    line-height: 1;
+    font-weight: bold;
+}
+
+h2 {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+h3 {
+    color: #fff;
+    font-size: 40px;
+    line-height: 1.5;
+}
+
+p1 {
+    color: #fff;
+    font-weight: lighter;
+}
+
+p1 a {
+    color: #fff;
+    font-weight: 300;
+    text-decoration: underline;
+}
+
+p1 a:hover {
+    color: #ddd;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+    width: 100%;
+    overflow: hidden;
+    display: block;
+    padding: 0;
+    padding-bottom: 50px;
+}
+
+#svgMap {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100%;
+}
+
+
+@media (max-width: 576px) {
+    #p5-canvas {
+        display: none;
+    }
+}
+
+
+#p5-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero-section img {
+    object-fit: cover;
+    height: auto;
+    width: 100%;
+}
+
+#p5-canvas canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+.hero-content {
+    position: relative;
+  
+    z-index: 1;
+    width: 100%;
+    opacity: 0.7;
+}
+
+
+.map-section {
+    position: relative;
+    padding: 50px;
+    z-index: 2;
+
+}
+
+.gradient-bar {
+    width: 100%;
+    max-width: 200px;
+    height: 12px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #c59b0e, #b70a0a);
+    margin-bottom: 8px;
+}
+
+
+.chart-container canvas,
+.chart-container2 canvas {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 400px;
+}
+
+
+@media (max-width: 992px) {
+    .map-section {
+        padding: 30px;
+    }
+}
+
+
+#Charts,
+#conclusion {
+    position: relative;
+    z-index: 2;
+    padding: 0 50px;
+}
+
+
+
+.svgMap-map-wrapper {
+    background: transparent !important;
+}
+
+.svgMap-map-wrapper .svgMap-country {
+    stroke: #000000 !important;
+}
+
+
+.svgMap-tooltip {
+    background: rgba(40, 40, 40, 0) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5) !important;
+    border-radius: 12px !important;
+    color: #e0e0e0 !important;
+    padding: 0 !important;
+    min-width: 200px !important;
+    overflow: hidden !important;
+}
+
+.svgMap-tooltip .svgMap-country {
+    background: rgba(255, 255, 255, 0.05) !important;
+    padding: 12px 15px !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    margin: 0 !important;
+}
+
+/* Fix flag alignment */
+.svgMap-tooltip .svgMap-country .svgMap-country-flag {
+    margin-right: 10px !important;
+}
+
+.svgMap-tooltip-content-container {
+    padding: 15px !important;
+}
+
+.svgMap-tooltip-content-container table td {
+    padding: 4px 0 !important;
+    color: #bbb !important;
+    font-size: 0.9rem !important;
+}
+
+.svgMap-tooltip-content-container table td span {
+    color: #fff !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    margin-left: 8px !important;
+}
+
+/* Control buttons (zoom) styling */
+.svgMap-map-controls-wrapper {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) !important;
+    border-radius: 4px !important;
+    overflow: hidden !important;
+}
+
+.svgMap-map-controls-zoom {
+    background: #3d3a38 !important;
+    border-color: #555 !important;
+}
+
+.svgMap-map-controls-zoom:hover {
+    background: #4a4a4a !important;
+}
+
+.svgMap-map-controls-zoom::before,
+.svgMap-map-controls-zoom::after {
+    background: #fff !important;
+}
+
+
+
+
+.legend-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.legend-color {
+    display: inline-block;
+    width: 30px;
+    height: 12px;
+    border-radius: 6px;
+    margin-right: 12px;
+}
+
+.legend-color.nodata {
+    background: #989898;
+}
+
+.legend-labels {
+    font-size: 0.9rem;
+    color: #ddd;
+}
+
+.legend-labels.block {
+    display: block;
+}
+
+.gradient-bar {
+    width: 100%;
+    max-width: 200px;
+    height: 12px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #c59b0e, #b70a0a);
+    margin-bottom: 8px;
+}
+
+
+@media (max-width: 768px) {
+    .map-section {
+        padding: 20px;
+    }
+
+    .maplegend {
+        padding-left: 0;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+}
+
+.chart-container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    width: 100%;
+    margin: 0;
+    display: block;
+}
+
+
+.genderchart .chart-container {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.genderchart canvas {
+    max-width: 100%;
+    height: auto !important;
+}
+
+.charts {
+    margin-top: 100px;
+}
+
+.chart-container2 {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    width: 100%;
+    margin-bottom: 50px;
+    padding: 50px;
+    display: block;
+}
+
+
+@media (max-width: 991px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 32px;
+    }
+
+    .chart-container,
+    .chart-container2 {
+        padding: 30px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    .hero-section {
+        padding-bottom: 30px;
+    }
+
+    .chart-container,
+    .chart-container2 {
+        padding: 20px !important;
+    }
+}

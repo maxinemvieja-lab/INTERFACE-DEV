@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Filipino Diaspora in Numbers</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- svgMap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/svgmap@v2.19.2/dist/svg-map.min.css" rel="stylesheet">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+ 
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div id="p5-canvas"></div>
+
+    
+    <section id="hero" class="hero-section">
+        <div class="hero-content container-fluid p-0">
+           
+            <div class="row m-0">
+                <div class="col-12 p-0">
+                    <img src="images/Group 4.png" alt="FILIPINO" class="img-fluid w-100" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="map" class="map-section">
+        <div class="container-fluid">
+         
+            <div class="row">
+                <div class="col-12 col-lg-4 mb-5 mb-lg-0">
+                    <h2>As of December 2024,</h2>
+                    <h1>over <br> 10 million Filipinos</h1>
+                    <h2>live or work overseas, spanning more than 200 countries (1)(2).</h2>
+                    <br>
+                    <p>This population is larger than the entire population of many countries like
+                        <a href="https://www.worldometers.info/world-population/greece-population/">Greece</a>,
+                        <a
+                            href="https://www.worldometers.info/world-population/switzerland-population/">Switzerland,</a>
+                        <a href="https://www.worldometers.info/world-population/china-hong-kong-sar-population/">Hong
+                            Kong,</a> and
+                        <a href="https://www.worldometers.info/world-population/singapore-population/">Singapore.</a>
+                    </p>
+
+                    <div class="row mt-5">
+                        <p>
+                            1. <a href="https://www.worldometers.info/world-population/singapore-population/">The
+                                Department of Foreign Affairs</a><br>
+                            2. <a
+                                href="https://cms-cdn.e.gov.ph/CFO/pdf/Compendium%20of%20Statistics%202025_04%20November%202025_compressed.pdf">Compendium
+                                of Statistics 2025 (04 November 2025)</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-8">
+                    <div class="row mb-2">
+                        <div class="col-12 col-lg-6 d-none d-lg-block"></div>
+
+                        <div class="col-12 col-md-5 col-lg-2 mb-3 mb-md-0">
+                            <div class="d-flex align-items-center">
+                                <span class="legend-labels me-2 mb-0">No Data</span>
+                                <span class="legend-color nodata mb-0"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-7 col-lg-4">
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="legend-labels mb-0"> < 5,000 </span>
+                                <div class="gradient-bar mb-0"></div>
+                                <span class="legend-labels mb-0">500,000+</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="svgMap"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Charts" class="mt-5 mb-5">
+        <div class="container-fluid">
+            <div class="genderchart">
+                <div class="row">
+                    <div class="col-12 col-xl-8 mb-4 mb-xl-0">
+                        <div class="chart-container h-100 p-3 p-md-5">
+                            <div class="row">
+                                <div class="col-12 col-md-6 mt-3 d-flex justify-content-center">
+                                        <canvas id="gender" class="w-100" style="max-width:400px;"></canvas>
+                                </div>
+                                <div class="col-12 col-md-6 justify-content-left mt-4 mt-md-3">
+                                    <div class="row mb-4">
+                                        <h1>Gender <br> Distribution</h1>
+                                    </div>
+                                    <p>Migration from the Philippines is increasingly feminized,
+                                        with females making up <strong>48%</strong> of total Filipino migrants.
+                                        This trend is driven by the global demand for "care labor" and service-oriented
+                                        roles. <br><br>
+                                        However, sex-disaggregated data on migration remains a challenge, with
+                                        <strong>18%</strong> of the
+                                        total
+                                        Filipino Diaspora unaccounted for.
+                                    </p>
+                                    <br>
+                                    <p1 class="source-link mt-4 d-block" style="position: relative; bottom: auto;">
+                                        Source: <a
+                                            href="https://sites.google.com/fsi.gov.ph/mattersofmigration/the-numbers/2024-overview?authuser=0">Matters
+                                            of Migration</a>
+                                    </p1>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-xl-4">
+                        <div class="chart-container">
+                            <img src="images/jeep.jpg" alt="" class="img-fluid"
+                                style="object-fit: cover; border-radius: 20px; width: 100%;">
+                        </div>
+                        <div class="row p-2">
+                            <p> Image by <a href="https://www.instagram.com/jilson.tiu/">Jilson Tiu</a></p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="chart-container p-5 h-100">
+                        <h2 class="text-center mb-4">Status of Filipino Migrants in 2024</h2>
+                        <canvas id="statusChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="chart-container p-5 h-100">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-lg-5 mb-4 mb-lg-0">
+                                <canvas id="age"></canvas>
+                            </div>
+                            <div class="col-12 col-lg-7 mt-lg-5 p-3 p-md-5">
+                                <h1 style="padding-bottom: 30px;">Age Distribution</h1>
+                                <p> The largest demographic by a wide margin is children aged 14 and below. The
+                                    population remains substantial through the teenage years
+                                    and early twenties before peaking again among young professionals. <br><br>Following
+                                    this
+                                    peak, there is a steady decline in population as age increases, though the numbers
+                                    briefly plateau
+                                    and even slightly rise around late middle age. <br><br>Finally, the
+                                    chart demonstrates that the oldest age brackets represent the smallest segments of
+                                    the community, tapering down to 77,643 immigrants aged 65 to 69 and just 73,502
+                                    individuals aged 70 and above.
+                                </p>
+                                <br>
+                                <p1 class="source-link mt-4 d-block" style="position: relative; bottom: auto;">
+                                    Source: <a
+                                        href="https://sites.google.com/fsi.gov.ph/mattersofmigration/the-numbers/2024-overview?authuser=0">Matters
+                                        of Migration</a>
+                                </p1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="conclusion">
+        <div class="container-fluid">
+            <div class="chart-container2">
+                <h1>The Resilience of a Global Nation</h1>
+                <br>
+                <p>The Filipino diaspora is no longer a temporary economic stop-gap but a structural reality of the
+                    modern Philippines, representing a "nation within a nation" of over 10 million people spanning more
+                    than 200 countries. This diaspora has become a critical pillar of the Philippine economy, playing a
+                    vital role in
+                    driving remittances, fostering innovation, and contributing to the country's global presence. As the
+                    Filipino diaspora continues to grow and diversify, it is poised to remain a cornerstone of
+                    Philippine resilience and prosperity in the years to come. <br><br>Beyond the statistics, the
+                    diaspora
+                    continues to redefine belonging through "Urban Bayanihan," constructing vibrant social spaces and
+                    community networks that exist independently of physical real estate. Ultimately, the story of the
+                    Filipino diaspora is one of adaptability and agency, transforming colonial displacement into a
+                    global network of influence that requires forward-thinking, culturally sensitive policies to ensure
+                    a sustainable future for all immigrants.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+    <script src="sketch.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="charts.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/svgmap@v2.19.2/dist/svg-map.umd.min.js"></script>
+    <script src="map.js"></script>
+
+</body>
+
+</html>
